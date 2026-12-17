@@ -32,7 +32,7 @@ Next install Snakemake.
 
 ```bash
 conda activate base
-mamba create -c conda-forge -c bioconda -n humi snakemake
+mamba create -c conda-forge -c bioconda -n humi "python=3.9" "snakemake<8"
 ```
 
 **4) Download the HUMI pipeline code**
@@ -40,7 +40,7 @@ mamba create -c conda-forge -c bioconda -n humi snakemake
 You can get the latest version of the HUMI from the GitHub repo as as follows.
 
 ```bash
-git clone https://github.com/aroth85/humi_pipeline
+git clone https://github.com/Roth-Lab/humi_pipeline
 ```
 
 # Running
