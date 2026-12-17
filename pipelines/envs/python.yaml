@@ -1,7 +1,9 @@
 channels:
    - conda-forge
 dependencies:
+   - python=3.9
    - inflection
-   - pandas
+   - pandas<2.2
    - plotnine
    - scipy
+   - setuptools<81

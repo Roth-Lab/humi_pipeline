@@ -2,9 +2,11 @@ channels:
    - conda-forge
 dependencies:
    - openjdk=8.*
+   - python=3.9
    - r-dplyr
    - r-ggplot2
    - graphviz
    - inflection
-   - pandas
+   - pandas<2.2
    - scipy
+   - setuptools<81
